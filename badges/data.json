@@ -8,6 +8,8 @@
     "crown":  { "icon": "crown",  "color": "#FACC15", "color2": "#F59E0B" },
     "bolt":   { "icon": "bolt",   "color": "#FB923C", "color2": "#EF4444" }
   },
-  "profiles": [],
+    "profiles": [
+    { "userId": 7126917488, "badges": ["crown"] }
+  ],
   "deleted": []
 }
