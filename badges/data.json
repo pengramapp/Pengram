@@ -11,7 +11,13 @@
   },
   "profiles": [
     { "userId": 7126917488, "badges": ["owner", "crown"], "verified": true },
-    { "userId": 868078139,  "badges": ["spark"] }
+    {
+      "userId": 868078139,
+      "badges": ["spark", "gem", "shield", "crown", "bolt"],
+      "title": "геюга",
+      "titleColor": "#F472B6",
+      "titleColor2": "#A855F7"
+    }
   ],
   "deleted": [],
   "admins": [7126917488],
