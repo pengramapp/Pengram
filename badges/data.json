@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": 1735689600000,
+  "updatedAt": 1798502400000,
   "badges": {
     "spark":  { "icon": "spark",  "color": "#7C5CFF", "color2": "#38BDF8" },
     "gem":    { "icon": "gem",    "color": "#22D3EE", "color2": "#818CF8" },
     "shield": { "icon": "shield", "color": "#34D399", "color2": "#10B981" },
-    "crown":  { "icon": "crown",  "color": "#FACC15", "color2": "#F59E0B" },
+    "crown":  { "icon": "crown",  "color": "#FACC15", "color2": "#F59E0B", "name": "Корона", "desc": "Главный спонсор" },
     "bolt":   { "icon": "bolt",   "color": "#FB923C", "color2": "#EF4444" },
     "owner":  { "type": "text", "text": "ВЛАДЕЛЕЦ", "color": "#FACC15", "color2": "#F59E0B", "name": "Владелец", "desc": "Основатель Pengram" },
     "support": { "type": "text", "text": "SUPPORT", "color": "#38BDF8", "color2": "#2563EB", "name": "Поддержка Pengram", "desc": "Официальная поддержка" },
@@ -16,7 +16,8 @@
   "profiles": [
     {
       "userId": 7126917488,
-      "badges": ["owner"]
+      "badges": ["owner"],
+      "about": "Создатель проекта Pengram, главный разработчик"
     },
     {
       "userId": 868078139,
